@@ -16,7 +16,7 @@ CLAUDE.md
 .claude/
 
 # Course documents (instructor-provided, not our code)
-*.docx
+
 *.pdf
 
 # macOS
